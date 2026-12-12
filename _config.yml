@@ -42,6 +42,8 @@ defaults:
       aux_links:
         "Google Play 에서 받기":
           - "https://play.google.com/store/apps/details?id=com.ralph.boardgame_tracker"
+        "App Store 에서 받기":
+          - "https://apps.apple.com/kr/app/id6806663843"
 
   # 日留아프리 고객 지원·정책 페이지의 우측 상단 스토어 링크
   - scope:
@@ -83,7 +85,7 @@ search:
   button: false
 
 # 우측 상단 보조 링크 — 헤더가 링크 자리를 넣게 하는 스위치로만 쓴다.
-# 실제 링크는 페이지별(page.aux_links, 위 defaults)로 정한다: 나이스보드 매뉴얼만 Play 링크.
+# 실제 링크는 페이지별(page.aux_links, 위 defaults)로 정한다 — 여기에 추가해도 화면에 나오지 않는다.
 aux_links:
   "Google Play 에서 받기":
     - "https://play.google.com/store/apps/details?id=com.ralph.boardgame_tracker"
