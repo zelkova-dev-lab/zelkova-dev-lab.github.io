@@ -20,6 +20,17 @@ title: Zelkova Dev Lab
 
 ---
 
+## 日留아프리
+
+일본 대학 진학을 준비하는 학생과 학부모를 위한 일본 유학 정보 앱입니다.
+
+- [**고객 지원**](/docs/nihonryugaku/) — 자주 묻는 질문 · 문의
+- [개인정보처리방침](/policy/nihonryugaku/privacy/)
+- [이용약관](/policy/nihonryugaku/terms/)
+- [계정·데이터 삭제 안내](/policy/nihonryugaku/delete/)
+
+---
+
 ## PowerLink
 
 - [개인정보처리방침](/policy/powerlink/privacy/)
