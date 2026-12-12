@@ -43,6 +43,24 @@ defaults:
         "Google Play 에서 받기":
           - "https://play.google.com/store/apps/details?id=com.ralph.boardgame_tracker"
 
+  # 日留아프리 고객 지원·정책 페이지의 우측 상단 스토어 링크
+  - scope:
+      path: "docs/nihonryugaku"
+    values:
+      aux_links:
+        "Google Play 에서 받기":
+          - "https://play.google.com/store/apps/details?id=com.ralph.nihon_ryugaku"
+        "App Store 에서 받기":
+          - "https://apps.apple.com/kr/app/id6845022723"
+  - scope:
+      path: "policy/nihonryugaku"
+    values:
+      aux_links:
+        "Google Play 에서 받기":
+          - "https://play.google.com/store/apps/details?id=com.ralph.nihon_ryugaku"
+        "App Store 에서 받기":
+          - "https://apps.apple.com/kr/app/id6845022723"
+
 # 커스텀 색상 스킴 (_sass/color_schemes/niceboard.scss)
 color_scheme: niceboard
 
