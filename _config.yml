@@ -38,6 +38,10 @@ defaults:
       # 앱 매뉴얼 안에서만 그 앱의 슬로건을 푸터에 쓴다.
       # (루트·정책 페이지는 연구소 화면이라 site.footer_content 가 그대로 나감)
       footer_tagline: '나이스보드 · 나이스 플레이, 나이스 보드!'
+      # 우측 상단 링크(_includes/components/aux_nav.html이 page.aux_links만 그린다)
+      aux_links:
+        "Google Play 에서 받기":
+          - "https://play.google.com/store/apps/details?id=com.ralph.boardgame_tracker"
 
 # 커스텀 색상 스킴 (_sass/color_schemes/niceboard.scss)
 color_scheme: niceboard
@@ -60,7 +64,8 @@ search:
   rel_url: true
   button: false
 
-# 우측 상단 보조 링크
+# 우측 상단 보조 링크 — 헤더가 링크 자리를 넣게 하는 스위치로만 쓴다.
+# 실제 링크는 페이지별(page.aux_links, 위 defaults)로 정한다: 나이스보드 매뉴얼만 Play 링크.
 aux_links:
   "Google Play 에서 받기":
     - "https://play.google.com/store/apps/details?id=com.ralph.boardgame_tracker"

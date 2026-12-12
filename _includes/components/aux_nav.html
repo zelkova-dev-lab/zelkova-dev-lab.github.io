@@ -1,0 +1,19 @@
+{%- comment -%}
+  우측 상단 링크는 페이지별로 정한다(page.aux_links — _config.yml의 defaults에서 앱 매뉴얼 경로마다 지정).
+  site.aux_links는 헤더가 이 부품을 넣게 하는 스위치로만 남긴다. 지정이 없는 페이지(다른 앱·정책 페이지)는 링크 없음.
+{%- endcomment -%}
+<nav aria-label="Auxiliary" class="aux-nav">
+  <ul class="aux-nav-list">
+    {% for link in page.aux_links %}
+      <li class="aux-nav-list-item">
+        <a href="{{ link.last }}" class="site-button"
+          {% if site.aux_links_new_tab %}
+          target="_blank" rel="noopener noreferrer"
+          {% endif %}
+        >
+          {{ link.first }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>
