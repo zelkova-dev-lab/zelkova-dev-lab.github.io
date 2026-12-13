@@ -19,7 +19,7 @@ BoardGameGeek(BGG) 데이터를 카탈로그로 쓰고, 화면은 전부 한국�
 
 ---
 
-## 이런 걸 할 수 있어요
+## 이런 걸 할 수 있습니다
 {: .no_toc }
 
 | | 무엇을 | 어디서 |
@@ -40,12 +40,12 @@ BoardGameGeek(BGG) 데이터를 카탈로그로 쓰고, 화면은 전부 한국�
 1. TOC
 {:toc}
 
-### 처음이신가요?
+### 처음이십니까?
 {: .no_toc }
 
 이 순서로 읽으면 가장 빠릅니다.
 
-1. [1.1 나이스보드는 어떤 앱인가요](01-getting-started/what-is-niceboard/) — 5분 개념 정리
+1. [1.1 나이스보드는 어떤 앱입니까](01-getting-started/what-is-niceboard/) — 5분 개념 정리
 2. [1.2 설치와 로그인](01-getting-started/login/) — 로그인 방식을 고르기 전에 꼭 읽어 주세요
 3. [1.4 퀵스타트: 첫 기록 5분](01-getting-started/quickstart/)
 4. [1.5 기존 데이터 가져오기](01-getting-started/import-existing-data/) — BGG · BG Stats 사용자용
@@ -84,5 +84,5 @@ BoardGameGeek(BGG) 데이터를 카탈로그로 쓰고, 화면은 전부 한국�
 
 {: .note }
 > 이 문서는 **나이스보드 v1.5.7** 기준으로 작성되었습니다.
-> 앱이 업데이트되면 화면이 조금 다를 수 있어요.
+> 앱이 업데이트되면 화면이 조금 다를 수 있습니다.
 > 버전별로 무엇이 바뀌었는지는 [14. 업데이트 기록](14-release-notes/)에 정리해 두었습니다.
