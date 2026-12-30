@@ -1,0 +1,64 @@
+---
+layout: null
+permalink: /ilyu/
+---
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일유앱 다운로드 | 일본유학·EJU 정보</title>
+<meta name="description" content="일본 대학의 학비·출원 일정·편차치·EJU 정보를 한국어로 모은 무료 앱, 일유앱(日留아프리)">
+<link rel="canonical" href="https://zelkova-dev-lab.github.io/ilyu/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="일유앱 다운로드 | 일본유학·EJU 정보">
+<meta property="og:description" content="일본 대학, 흩어진 정보를 한곳에. 학비 · 출원 일정 · 편차치 · EJU">
+<meta property="og:url" content="https://zelkova-dev-lab.github.io/ilyu/">
+<meta property="og:image" content="https://zelkova-dev-lab.github.io/ilyu/og.png">
+<meta name="theme-color" content="#1F3A63">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#1F3A63;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.5;word-break:keep-all}
+main{max-width:460px;margin:0 auto;padding:32px 24px 0;text-align:center}
+.icon{width:80px;height:80px;border-radius:18px;display:block;margin:0 auto 14px;border:1px solid rgba(255,255,255,.25)}
+h1{font-size:30px;line-height:1.25}
+.name{color:#D4A857;font-weight:600;margin-top:2px}
+.lead{font-size:18px;font-weight:600;margin-top:16px}
+.sub{color:#D3DCEA;font-size:15px;margin-top:4px}
+.stores{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.stores a{display:block;padding:15px;border-radius:14px;font-size:17px;font-weight:700;text-decoration:none;background:#fff;color:#1F3A63}
+.stores a.first{order:-1;background:#D4A857;color:#14233C}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tip{font-size:13px;color:#D3DCEA;margin-top:14px}
+.shot{display:block;width:78%;height:auto;margin:30px auto 0;border-radius:24px;border:5px solid #14233C}
+footer{font-size:13px;color:#D3DCEA;padding:26px 0 34px}
+footer a{color:#fff;margin:0 6px;display:inline-block;padding:6px 0}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" width="80" height="80" alt="">
+  <h1>일유앱</h1>
+  <p class="name">日留아프리</p>
+  <p class="lead">일본 대학, 흩어진 정보를 한곳에</p>
+  <p class="sub">학비 · 출원 일정 · 편차치 · EJU</p>
+  <div class="stores">
+    <a id="android" href="https://play.google.com/store/apps/details?id=com.ralph.nihon_ryugaku">Google Play에서 무료로 받기</a>
+    <a id="ios" href="https://apps.apple.com/kr/app/id6845022723">App Store에서 무료로 받기</a>
+  </div>
+  <p class="tip">눌러도 열리지 않으면 오른쪽 위 메뉴에서<br>외부 브라우저로 열어 주세요</p>
+  <img class="shot" src="home.jpg" width="632" height="1240" alt="일유앱 홈 화면: 다음 출원 일정과 대학·학과 검색">
+  <footer>
+    <a href="/docs/nihonryugaku/">고객 지원</a><a href="/policy/nihonryugaku/privacy/">개인정보처리방침</a>
+    <p>Zelkova Dev Lab</p>
+  </footer>
+</main>
+<script>
+// 보고 있는 기기의 스토어를 위에 강조한다. 스크립트가 없어도 두 버튼은 모두 보인다.
+var ua = navigator.userAgent;
+var id = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) ? 'ios' : null;
+if (id) document.getElementById(id).className = 'first';
+</script>
+</body>
+</html>
